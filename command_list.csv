@@ -1,0 +1,24 @@
+    1  git clone https://github.com/an-na-kuzmina/HW_10.git
+    2  cd /d/github/goit-qa
+    3  cd /d/github/goit-qa/HW_10
+    4  touch text_ignore.txt
+    5  nano .gitignore
+    6  git status
+    7  git add .
+    8  git commit -m "add text_ignore.txt and change gitignore"
+    9  touch main_text.txt
+   10  git add .
+   11  git commit -m "add file main_text.txt"
+   12  git branch develop
+   13  git checkout develop
+   14  touch develop_test.txt
+   15  git add .
+   16  git commit -m "add file develop_test.txt"
+   17  nano develop_test.txt
+   18  git status
+   19  git add .
+   20  git commit -m "add 1 line in file develop_test.txt"
+   21  git checkout "main"
+   22  git merge "develop"
+   23  git log
+   24  history > command_list.csv
